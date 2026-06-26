@@ -1,0 +1,10 @@
+node_modules/
+*.sqlite
+*.db
+.env
+backup_*.json
+assets/profiles/*.jpg
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
